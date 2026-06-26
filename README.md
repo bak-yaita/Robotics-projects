@@ -1,0 +1,2 @@
+This project is a simulation in webots compatible with python 3.7 to 3.9. It comprises of drones that autonomously extinguish forest fires by dropping water on the fires.
+It converts the camera image to HSV colour space and then applies two masks: smoke (bright white/grey) and fire core (orange/red). these masks are combined and contour detection is run on the result. the largest contour centroid is returned as fire target coordinates.
